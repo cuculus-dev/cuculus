@@ -45,7 +45,7 @@
   "devDependencies": {
     "@fontsource/material-icons": "5.0.18",
     "@fontsource/roboto": "5.0.13",
-    "@next/bundle-analyzer": "14.2.5",
+    "@next/bundle-analyzer": "14.2.35",
     "@storybook/addon-essentials": "8.4.4",
     "@storybook/addon-interactions": "8.4.4",
     "@storybook/addon-links": "8.4.4",
